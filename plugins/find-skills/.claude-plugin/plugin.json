@@ -1,0 +1,8 @@
+{
+  "name": "find-skills",
+  "description": "Finds and installs skills from the open ecosystem",
+  "author": {
+    "name": "vercel-labs"
+  },
+  "homepage": "https://github.com/vercel-labs/skills"
+}

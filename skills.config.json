@@ -1,0 +1,40 @@
+{
+  "name": "my-ai-skills",
+  "sources": [
+    {
+      "plugin": "grill",
+      "description": "Interviews you to sharpen a plan or design",
+      "repo": "mattpocock/skills",
+      "path": "skills/productivity",
+      "skills": ["grill-me", "grilling"]
+    },
+    {
+      "plugin": "superpowers",
+      "description": "Planning, TDD, debugging and code review workflows",
+      "repo": "obra/superpowers",
+      "path": "skills",
+      "skills": "*"
+    },
+    {
+      "plugin": "find-skills",
+      "description": "Finds and installs skills from the open ecosystem",
+      "repo": "vercel-labs/skills",
+      "path": "skills",
+      "skills": ["find-skills"]
+    },
+    {
+      "plugin": "benjitaylor",
+      "description": "Design and motion skills, including Stageshow",
+      "repo": "benjitaylor/skills",
+      "path": ".",
+      "skills": "*"
+    },
+    {
+      "plugin": "vercel",
+      "description": "React, UI, writing and Vercel skills",
+      "repo": "vercel-labs/agent-skills",
+      "path": "skills",
+      "skills": "*"
+    }
+  ]
+}

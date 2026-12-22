@@ -1,0 +1,34 @@
+{
+  "name": "my-ai-skills",
+  "description": "Personal skill collection, synced automatically from GitHub",
+  "owner": {
+    "name": "my-ai-skills"
+  },
+  "plugins": [
+    {
+      "name": "benjitaylor",
+      "source": "./plugins/benjitaylor",
+      "description": "Design and motion skills, including Stageshow"
+    },
+    {
+      "name": "find-skills",
+      "source": "./plugins/find-skills",
+      "description": "Finds and installs skills from the open ecosystem"
+    },
+    {
+      "name": "grill",
+      "source": "./plugins/grill",
+      "description": "Interviews you to sharpen a plan or design"
+    },
+    {
+      "name": "superpowers",
+      "source": "./plugins/superpowers",
+      "description": "Planning, TDD, debugging and code review workflows"
+    },
+    {
+      "name": "vercel",
+      "source": "./plugins/vercel",
+      "description": "React, UI, writing and Vercel skills"
+    }
+  ]
+}

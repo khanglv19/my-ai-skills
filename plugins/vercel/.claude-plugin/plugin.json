@@ -1,0 +1,8 @@
+{
+  "name": "vercel",
+  "description": "React, UI, writing and Vercel skills",
+  "author": {
+    "name": "vercel-labs"
+  },
+  "homepage": "https://github.com/vercel-labs/agent-skills"
+}

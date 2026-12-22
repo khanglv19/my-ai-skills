@@ -1,0 +1,65 @@
+{
+  "grill": {
+    "repo": "mattpocock/skills",
+    "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "4e33b81451cb0e460fa20e9600e2c5044e2c3df0eeed38820d7e072bca086dce",
+    "skills": [
+      "grill-me",
+      "grilling"
+    ]
+  },
+  "superpowers": {
+    "repo": "obra/superpowers",
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "hash": "ed22be049043fc8d04f81e46efce35bfa4f61069bf38bb652a0ba1e63912250e",
+    "skills": [
+      "brainstorming",
+      "diagnosing-superpowers",
+      "dispatching-parallel-agents",
+      "executing-plans",
+      "finishing-a-development-branch",
+      "receiving-code-review",
+      "requesting-code-review",
+      "subagent-driven-development",
+      "systematic-debugging",
+      "test-driven-development",
+      "using-git-worktrees",
+      "using-superpowers",
+      "verification-before-completion",
+      "writing-plans",
+      "writing-skills"
+    ]
+  },
+  "find-skills": {
+    "repo": "vercel-labs/skills",
+    "commit": "248fea646fa7fdc2ebee05b7c083550047bc884b",
+    "hash": "d322bea36d4f9809c103e891898a51f3eb83e9b8aad721c8db08ecf438594fb6",
+    "skills": [
+      "find-skills"
+    ]
+  },
+  "benjitaylor": {
+    "repo": "benjitaylor/skills",
+    "commit": "299140fafd08df55a9c234e610c3f64af3f45531",
+    "hash": "ad3aac2330c0fd78b328e7797881384a839b19d8e9a278e56668f9a6cf6619bc",
+    "skills": [
+      "stageshow"
+    ]
+  },
+  "vercel": {
+    "repo": "vercel-labs/agent-skills",
+    "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+    "hash": "a320e94e35441cbe339204ff48adba744105c7c54fbcc52e23b6955a8e248bdc",
+    "skills": [
+      "deploy-to-vercel",
+      "vercel-cli-with-tokens",
+      "vercel-composition-patterns",
+      "vercel-optimize",
+      "vercel-react-best-practices",
+      "vercel-react-native-skills",
+      "vercel-react-view-transitions",
+      "web-design-guidelines",
+      "writing-guidelines"
+    ]
+  }
+}
