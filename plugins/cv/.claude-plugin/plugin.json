@@ -1,0 +1,8 @@
+{
+  "name": "cv",
+  "description": "Reviews a CV against best practices",
+  "author": {
+    "name": "BreakingBitStudio"
+  },
+  "homepage": "https://github.com/BreakingBitStudio/cv-reviewer-skills"
+}

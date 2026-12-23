@@ -1,0 +1,8 @@
+{
+  "name": "winui",
+  "description": "Build, test and package WinUI 3 apps",
+  "author": {
+    "name": "microsoft"
+  },
+  "homepage": "https://github.com/microsoft/winappCli"
+}

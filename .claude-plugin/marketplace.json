@@ -11,6 +11,11 @@
       "description": "Design and motion skills, including Stageshow"
     },
     {
+      "name": "cv",
+      "source": "./plugins/cv",
+      "description": "Reviews a CV against best practices"
+    },
+    {
       "name": "find-skills",
       "source": "./plugins/find-skills",
       "description": "Finds and installs skills from the open ecosystem"
@@ -21,6 +26,11 @@
       "description": "Interviews you to sharpen a plan or design"
     },
     {
+      "name": "nextjs",
+      "source": "./plugins/nextjs",
+      "description": "Official Next.js testing and performance workflows"
+    },
+    {
       "name": "superpowers",
       "source": "./plugins/superpowers",
       "description": "Planning, TDD, debugging and code review workflows"
@@ -28,7 +38,17 @@
     {
       "name": "vercel",
       "source": "./plugins/vercel",
-      "description": "React, UI, writing and Vercel skills"
+      "description": "React, UI, writing and Vercel deployment skills"
+    },
+    {
+      "name": "web-extra",
+      "source": "./plugins/web-extra",
+      "description": "Frontend design and web app testing"
+    },
+    {
+      "name": "winui",
+      "source": "./plugins/winui",
+      "description": "Build, test and package WinUI 3 apps"
     }
   ]
 }

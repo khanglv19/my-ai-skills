@@ -1,0 +1,8 @@
+{
+  "name": "nextjs",
+  "description": "Official Next.js testing and performance workflows",
+  "author": {
+    "name": "vercel"
+  },
+  "homepage": "https://github.com/vercel/next.js"
+}

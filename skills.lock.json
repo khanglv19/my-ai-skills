@@ -49,17 +49,56 @@
   "vercel": {
     "repo": "vercel-labs/agent-skills",
     "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
-    "hash": "a320e94e35441cbe339204ff48adba744105c7c54fbcc52e23b6955a8e248bdc",
+    "hash": "3f7c80c2de695010f0365956021675560f1bbaaaebf37c32bff39d21caa25d07",
     "skills": [
       "deploy-to-vercel",
-      "vercel-cli-with-tokens",
       "vercel-composition-patterns",
       "vercel-optimize",
       "vercel-react-best-practices",
-      "vercel-react-native-skills",
       "vercel-react-view-transitions",
       "web-design-guidelines",
       "writing-guidelines"
+    ]
+  },
+  "nextjs": {
+    "repo": "vercel/next.js",
+    "commit": "1a55998f9d3e6c97851a9760e89638aac1d6f4e9",
+    "hash": "48983e2a19c2540245307996a925e8553f14845291c583892dd557d94f3bc8c9",
+    "skills": [
+      "next-bundle-optimizer",
+      "next-dev-loop",
+      "next-performance"
+    ]
+  },
+  "web-extra": {
+    "repo": "anthropics/skills",
+    "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "hash": "c39c6d34de9ab50d68153e5a452d783e14c670dd15d2f276ab58402c7f7977eb",
+    "skills": [
+      "frontend-design",
+      "webapp-testing"
+    ]
+  },
+  "winui": {
+    "repo": "microsoft/winappCli",
+    "commit": "a70b1a83d0236c49065d5511eed9cec953d82dc5",
+    "hash": "64492e0ddd4ab89c9fb0c80757752fb5658c60865937175e7df8cf0a8d459baa",
+    "skills": [
+      "winui-code-review",
+      "winui-design",
+      "winui-dev-workflow",
+      "winui-packaging",
+      "winui-setup",
+      "winui-ui-testing",
+      "winui-wpf-migration"
+    ]
+  },
+  "cv": {
+    "repo": "BreakingBitStudio/cv-reviewer-skills",
+    "commit": "6bb1ca05cb342e136ab2dbc784663f3c0ac5aa31",
+    "hash": "bb4077b6deea77a0b73967ff0e7b9eec462134fae2ad92b429a6a5af460b9027",
+    "skills": [
+      "cv-reviewer"
     ]
   }
 }
