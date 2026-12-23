@@ -6,10 +6,7 @@
       "description": "Interviews you to sharpen a plan or design",
       "repo": "mattpocock/skills",
       "path": "skills/productivity",
-      "skills": [
-        "grill-me",
-        "grilling"
-      ]
+      "skills": ["grill-me", "grilling"]
     },
     {
       "plugin": "superpowers",
@@ -23,9 +20,7 @@
       "description": "Finds and installs skills from the open ecosystem",
       "repo": "vercel-labs/skills",
       "path": "skills",
-      "skills": [
-        "find-skills"
-      ]
+      "skills": ["find-skills"]
     },
     {
       "plugin": "benjitaylor",
@@ -54,21 +49,7 @@
       "description": "Official Next.js testing and performance workflows",
       "repo": "vercel/next.js",
       "path": "skills",
-      "skills": [
-        "next-dev-loop",
-        "next-performance",
-        "next-bundle-optimizer"
-      ]
-    },
-    {
-      "plugin": "web-extra",
-      "description": "Frontend design and web app testing",
-      "repo": "anthropics/skills",
-      "path": "skills",
-      "skills": [
-        "frontend-design",
-        "webapp-testing"
-      ]
+      "skills": ["next-dev-loop", "next-performance", "next-bundle-optimizer"]
     },
     {
       "plugin": "winui",
@@ -82,9 +63,7 @@
       "description": "Reviews a CV against best practices",
       "repo": "BreakingBitStudio/cv-reviewer-skills",
       "path": "skills",
-      "skills": [
-        "cv-reviewer"
-      ]
+      "skills": ["cv-reviewer"]
     }
   ]
 }
