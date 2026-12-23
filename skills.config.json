@@ -6,7 +6,10 @@
       "description": "Interviews you to sharpen a plan or design",
       "repo": "mattpocock/skills",
       "path": "skills/productivity",
-      "skills": ["grill-me", "grilling"]
+      "skills": [
+        "grill-me",
+        "grilling"
+      ]
     },
     {
       "plugin": "superpowers",
@@ -20,7 +23,9 @@
       "description": "Finds and installs skills from the open ecosystem",
       "repo": "vercel-labs/skills",
       "path": "skills",
-      "skills": ["find-skills"]
+      "skills": [
+        "find-skills"
+      ]
     },
     {
       "plugin": "benjitaylor",
@@ -31,10 +36,55 @@
     },
     {
       "plugin": "vercel",
-      "description": "React, UI, writing and Vercel skills",
+      "description": "React, UI, writing and Vercel deployment skills",
       "repo": "vercel-labs/agent-skills",
       "path": "skills",
+      "skills": [
+        "react-best-practices",
+        "composition-patterns",
+        "react-view-transitions",
+        "web-design-guidelines",
+        "writing-guidelines",
+        "deploy-to-vercel",
+        "vercel-optimize"
+      ]
+    },
+    {
+      "plugin": "nextjs",
+      "description": "Official Next.js testing and performance workflows",
+      "repo": "vercel/next.js",
+      "path": "skills",
+      "skills": [
+        "next-dev-loop",
+        "next-performance",
+        "next-bundle-optimizer"
+      ]
+    },
+    {
+      "plugin": "web-extra",
+      "description": "Frontend design and web app testing",
+      "repo": "anthropics/skills",
+      "path": "skills",
+      "skills": [
+        "frontend-design",
+        "webapp-testing"
+      ]
+    },
+    {
+      "plugin": "winui",
+      "description": "Build, test and package WinUI 3 apps",
+      "repo": "microsoft/winappCli",
+      "path": "plugins/winui/agent-plugin/skills",
       "skills": "*"
+    },
+    {
+      "plugin": "cv",
+      "description": "Reviews a CV against best practices",
+      "repo": "BreakingBitStudio/cv-reviewer-skills",
+      "path": "skills",
+      "skills": [
+        "cv-reviewer"
+      ]
     }
   ]
 }
