@@ -70,15 +70,6 @@
       "next-performance"
     ]
   },
-  "web-extra": {
-    "repo": "anthropics/skills",
-    "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
-    "hash": "c39c6d34de9ab50d68153e5a452d783e14c670dd15d2f276ab58402c7f7977eb",
-    "skills": [
-      "frontend-design",
-      "webapp-testing"
-    ]
-  },
   "winui": {
     "repo": "microsoft/winappCli",
     "commit": "a70b1a83d0236c49065d5511eed9cec953d82dc5",

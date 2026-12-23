@@ -41,11 +41,6 @@
       "description": "React, UI, writing and Vercel deployment skills"
     },
     {
-      "name": "web-extra",
-      "source": "./plugins/web-extra",
-      "description": "Frontend design and web app testing"
-    },
-    {
       "name": "winui",
       "source": "./plugins/winui",
       "description": "Build, test and package WinUI 3 apps"
