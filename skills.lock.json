@@ -62,8 +62,8 @@
   },
   "nextjs": {
     "repo": "vercel/next.js",
-    "commit": "1a55998f9d3e6c97851a9760e89638aac1d6f4e9",
-    "hash": "48983e2a19c2540245307996a925e8553f14845291c583892dd557d94f3bc8c9",
+    "commit": "0bd4bf275078ebcd2e0edbc79207cd692dce1dfb",
+    "hash": "d55af602c089e9c84137cc32b5f5075b76c4807a5bb51f0833c150685abb386b",
     "skills": [
       "next-bundle-optimizer",
       "next-dev-loop",
